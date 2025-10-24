@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# MRI data files (large)
+*.mnc.gz
+*.mnc
+*.nii.gz
+*.nii
+
+# OS files
+.DS_Store
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env*.local
+
